@@ -1,0 +1,52 @@
+{
+ "id": "sample-qiita",
+ "date": "2026-12-01",
+ "media": "qiita",
+ "title": "（例）はじめての記事",
+ "structureConfirmed": false,
+ "flowNotes": [],
+ "sections": [
+  {
+   "id": "s0",
+   "heading": "はじめに",
+   "intent": "何の記事か、なぜ書いたか。",
+   "materials": [
+    "試したこと：〇〇",
+    "きっかけ：〇〇"
+   ],
+   "draft": "",
+   "final": "",
+   "note": "",
+   "origin": "writer",
+   "proposal": null,
+   "state": "todo"
+  },
+  {
+   "id": "s1",
+   "heading": "やったこと",
+   "intent": "手順と結果。読む人が再現できるように。",
+   "materials": [
+    "手順1：〇〇",
+    "結果：〇〇"
+   ],
+   "draft": "",
+   "final": "",
+   "note": "",
+   "origin": "writer",
+   "proposal": null,
+   "state": "todo"
+  },
+  {
+   "id": "s2",
+   "heading": "おわりに",
+   "intent": "わかったこと、次にやりたいこと。",
+   "materials": [],
+   "draft": "",
+   "final": "",
+   "note": "",
+   "origin": "writer",
+   "proposal": null,
+   "state": "todo"
+  }
+ ]
+}
