@@ -2,7 +2,7 @@
 
 1人アドベントカレンダー（Qiita・Zenn・noteに毎日1本ずつ、25日で75本）を書くために作った、自分用のブログ執筆ツールです。本文は自分で書き、AIには材料を並べることと、軽く直すことだけを任せます。
 
-紹介記事：（Qiitaの記事のURL）
+紹介記事：https://qiita.com/haruto-kamijo/items/150f9d02e4d38ce6c48d
 
 ![通して読む画面](images/desk-read.png)
 
